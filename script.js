@@ -615,9 +615,9 @@ document.querySelectorAll('.cap-list, .process-steps, .trust-cards, .service-gri
     "Preparación de impuestos personales y empresariales, representación ante el IRS, solicitudes de ITIN, herencias, fideicomisos y más en Elite Taxes OKC.",
     "إعداد ضرائب الأفراد والشركات والتمثيل أمام مصلحة الضرائب وطلبات ITIN ودعم ضرائب التركات والصناديق الاستئمانية والمزيد."
   ],
-  "Contact Elite Taxes OKC at 405-778-5388 or elitetaxesllcokc@gmail.com. Office: 1117 N Robinson Ave, Suite 205, Oklahoma City, OK 73103.": [
-    "Comuníquese con Elite Taxes OKC al 405-778-5388 o elitetaxesllcokc@gmail.com. Oficina: 1117 N Robinson Ave, Suite 205, Oklahoma City, OK 73103.",
-    "تواصل مع Elite Taxes OKC عبر 405-778-5388 أو elitetaxesllcokc@gmail.com. المكتب: 1117 N Robinson Ave, Suite 205, Oklahoma City, OK 73103."
+  "Contact Elite Taxes OKC at 405-778-5388 or elitetaxesllcokc@gmail.com. Office: 7 NE 6th Street, Suite E-100, Oklahoma City, OK 73103.": [
+    "Comuníquese con Elite Taxes OKC al 405-778-5388 o elitetaxesllcokc@gmail.com. Oficina: 7 NE 6th Street, Suite E-100, Oklahoma City, OK 73103.",
+    "تواصل مع Elite Taxes OKC عبر 405-778-5388 أو elitetaxesllcokc@gmail.com. المكتب: 7 NE 6th Street, Suite E-100, Oklahoma City, OK 73103."
   ]
 };
   const supported = new Set(['en', 'es', 'ar']);
